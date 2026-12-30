@@ -1,0 +1,8 @@
+{
+  "name": "Il mio Guardaroba",
+  "short_name": "Guardaroba",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#181b20"
+}
